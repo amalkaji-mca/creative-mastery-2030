@@ -54,6 +54,12 @@ By the end of the program, learners will have:
 5. Document your process and final outcomes.
 6. Seek regular feedback and revise your work.
 
+## Current Progress
+
+The foundations section contains **9 lesson notes** and **9 matching exercise notes**, from design basics through user-centred design. Start with the [foundation lessons](00-FOUNDATIONS/01-LESSONS/) and [exercises](00-FOUNDATIONS/02-EXERCISES/).
+
+The remaining curriculum areas and the [progress tracker](13-PROGRESS-TRACKER/) currently provide folder guides and structure; no daily logs, reviews, project deliverables, or portfolio pieces are recorded there yet. A completion percentage is therefore not available from the repository contents.
+
 ## Repository Use
 
 This repository is intended to organise learning resources, exercises, references, project files, and portfolio-ready work throughout the full program.
